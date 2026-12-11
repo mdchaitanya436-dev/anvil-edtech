@@ -84,9 +84,9 @@
     data.submittedAt = new Date().toISOString();
 
     var summary =
-      'Hi Anvil Edtech, I want a demo.\n' +
+      'Hi Anvil Edtech, enquiry from your website.\n' +
       'Name: ' + data.name + '\n' +
-      'Institute / school: ' + data.institute + '\n' +
+      'Organisation: ' + data.institute + '\n' +
       'Type: ' + data.type + '\n' +
       'City: ' + data.city + '\n' +
       'Students: ' + (data.students || '-') + '\n' +
