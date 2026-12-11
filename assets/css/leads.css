@@ -26,6 +26,7 @@
 .proof a:hover { border-color: var(--gold); }
 .proof b { display: block; }
 .proof span { color: var(--muted); font-size: .92rem; }
+.proof.four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .demo-wrap { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2rem; align-items: start; }
 .demo-form { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.4rem; box-shadow: var(--shadow-md); }
@@ -52,7 +53,7 @@
 
 @media (max-width: 900px) {
   .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .proof, .audience, .demo-wrap { grid-template-columns: 1fr; }
+  .proof, .proof.four, .audience, .demo-wrap { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) {
   .demo-form .row { grid-template-columns: 1fr; }
